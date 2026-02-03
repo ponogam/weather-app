@@ -1,0 +1,77 @@
+@import "../../styles/variables";
+@import "../../styles/mixins";
+
+.ai-panel {
+  width: min(900px, 92vw);
+  @include card;
+  padding: 14px;
+}
+
+.ai-panel__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.ai-panel__title {
+  font-weight: 800;
+}
+
+.ai-panel__subtitle {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.ai-panel__controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.ai-panel__input {
+  flex: 1;
+  min-width: 260px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+}
+
+.ai-panel__btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  background: white;
+  cursor: pointer;
+}
+
+.ai-panel__btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ai-panel__btn--ghost {
+  opacity: 0.85;
+}
+
+.ai-panel__error {
+  margin-top: 10px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.ai-panel__output {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.ai-panel__text {
+  margin: 0;
+  white-space: pre-wrap;
+  font-family: inherit;
+  line-height: 1.35;
+}

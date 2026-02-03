@@ -1,0 +1,25 @@
+.env-warning {
+  max-width: 900px;
+  margin: 16px auto;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #fff3cd;
+  border: 1px solid #ffecb5;
+  color: #664d03;
+
+  ul {
+    margin: 6px 0;
+    padding-left: 18px;
+  }
+
+  code {
+    background: rgba(0,0,0,0.06);
+    padding: 2px 6px;
+    border-radius: 6px;
+  }
+}
+
+.env-warning__hint {
+  font-size: 13px;
+  opacity: 0.85;
+}

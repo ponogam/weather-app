@@ -1,0 +1,60 @@
+@import "../../styles/variables";
+@import "../../styles/mixins";
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(140px, 1fr));
+  gap: 12px;
+  width: min(900px, 92vw);
+}
+
+.forecast__day {
+  @include card;
+  padding: 12px;
+}
+
+.forecast__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.forecast__label {
+  font-weight: 600;
+}
+
+.forecast__icon {
+  width: 46px;
+  height: 46px;
+}
+
+.forecast__temps {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  margin-top: 8px;
+}
+
+.forecast__max {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.forecast__min {
+  font-size: 16px;
+  opacity: 0.7;
+}
+
+.forecast__desc {
+  margin-top: 6px;
+  font-size: 13px;
+  opacity: 0.8;
+  text-transform: capitalize;
+}
+
+@media (max-width: 900px) {
+  .forecast {
+    grid-template-columns: repeat(2, minmax(140px, 1fr));
+  }
+}

@@ -1,0 +1,27 @@
+@import "./styles/variables";
+@import "./styles/mixins";
+
+body {
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+  background-color: $bg-color;
+  color: $text-color;
+}
+
+.App {
+  //min-height: 100vh;
+  @include center;
+  flex-direction: column;
+  gap: 24px;
+
+  h1 {
+    color: $primary-color;
+  }
+
+  select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+}
